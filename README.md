@@ -55,7 +55,7 @@
 </picture>
 
 <!-- FRASE:INICIO -->
-<p align="center"><sub>FRASE DO DIA</sub><br/><em>"Backlog infinito, café também."</em></p>
+<p align="center"><sub>FRASE DO DIA</sub><br/><em>"Sistema bom é aquele que deixa o dono tirar férias."</em></p>
 <!-- FRASE:FIM -->
 
 <img src="assets/rodape.svg" width="100%" alt="Valeu pela visita! Feito com café, Claude Code e uma pitada de caos."/>
