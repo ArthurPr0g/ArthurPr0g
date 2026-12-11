@@ -55,7 +55,7 @@
 </picture>
 
 <!-- FRASE:INICIO -->
-<p align="center"><sub>FRASE DO DIA</sub><br/><em>"Não é bug, é uma funcionalidade surpresa."</em></p>
+<p align="center"><sub>FRASE DO DIA</sub><br/><em>"Meu código não tem bugs. Tem easter eggs não documentados."</em></p>
 <!-- FRASE:FIM -->
 
 <img src="assets/rodape.svg" width="100%" alt="Valeu pela visita! Feito com café, Claude Code e uma pitada de caos."/>
