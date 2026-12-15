@@ -55,7 +55,7 @@
 </picture>
 
 <!-- FRASE:INICIO -->
-<p align="center"><sub>FRASE DO DIA</sub><br/><em>"O cronograma é otimista. Eu também."</em></p>
+<p align="center"><sub>FRASE DO DIA</sub><br/><em>"Primeiro faz funcionar, depois faz bonito, depois faz rápido."</em></p>
 <!-- FRASE:FIM -->
 
 <img src="assets/rodape.svg" width="100%" alt="Valeu pela visita! Feito com café, Claude Code e uma pitada de caos."/>
